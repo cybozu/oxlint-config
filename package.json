@@ -64,6 +64,11 @@
   ],
   "author": "cybozu",
   "license": "MIT",
+  "dependencies": {
+    "is-glob": "^4.0.3",
+    "jsonc-parser": "^3.3.1",
+    "micromatch": "^4.0.8"
+  },
   "peerDependencies": {
     "oxlint": ">=1.85.0",
     "oxlint-tsgolint": ">=7.0.2003"
@@ -74,6 +79,8 @@
     }
   },
   "devDependencies": {
+    "@types/is-glob": "4.0.4",
+    "@types/micromatch": "4.0.10",
     "@types/node": "26.6.6",
     "oxlint": "1.90.0",
     "oxlint-tsgolint": "7.0.2005",

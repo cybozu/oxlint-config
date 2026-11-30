@@ -54,6 +54,27 @@ export default defineConfig({ extends: [reactTypescript, kintoneDev] });
 
 See [src/plugins/kintone/README.md](src/plugins/kintone/README.md) for the rules.
 
+Rules that need project-specific options, such as `kintone/strict-dependencies`, are not enabled by the preset.
+Load the plugin with `jsPlugins` and configure them yourself:
+
+```ts
+import { defineConfig } from "oxlint";
+import reactTypescript from "@cybozu/oxlint-config/presets/react-typescript";
+
+export default defineConfig({
+  extends: [reactTypescript],
+  jsPlugins: ["@cybozu/oxlint-config/plugins/kintone"],
+  rules: {
+    "kintone/strict-dependencies": [
+      "error",
+      [{ module: "src/repositories", allowReferenceFrom: ["src/pages"] }],
+    ],
+  },
+});
+```
+
+The `kintone` plugin is a JS plugin of oxlint, which is not stable yet.
+
 ## Development
 
 ```bash

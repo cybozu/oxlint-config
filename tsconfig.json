@@ -9,7 +9,7 @@
     // See also https://aka.ms/tsconfig/module
     "module": "nodenext",
     "target": "esnext",
-    // `node` is for the tests (`node:test`). The build does not include it (see tsconfig.build.json).
+    // `node` is for the plugin rules that read files (e.g. `tsconfig.json`) and the tests (`node:test`).
     "types": ["node"],
 
     // Other Outputs
