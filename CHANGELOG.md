@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0](https://github.com/cybozu/oxlint-config/compare/v0.7.0...v0.8.0) (2026-11-30)
+
+
+### Features
+
+* add kintone/strict-dependencies rule ([#26](https://github.com/cybozu/oxlint-config/issues/26)) ([9a35e01](https://github.com/cybozu/oxlint-config/commit/9a35e014fe3bbbd2581703f029165155d16dc84a))
+
 ## [0.7.0](https://github.com/cybozu/oxlint-config/compare/v0.6.0...v0.7.0) (2026-11-05)
 
 
