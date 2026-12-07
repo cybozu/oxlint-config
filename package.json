@@ -71,10 +71,14 @@
   },
   "peerDependencies": {
     "oxlint": ">=1.85.0",
-    "oxlint-tsgolint": ">=7.0.2003"
+    "oxlint-tsgolint": ">=7.0.2003",
+    "tsrs": ">=7.1.0-beta.tsrs9"
   },
   "peerDependenciesMeta": {
     "oxlint-tsgolint": {
+      "optional": true
+    },
+    "tsrs": {
       "optional": true
     }
   },
@@ -82,8 +86,9 @@
     "@types/is-glob": "4.0.4",
     "@types/micromatch": "4.0.10",
     "@types/node": "26.6.6",
-    "oxlint": "1.90.0",
-    "oxlint-tsgolint": "7.0.2005",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "tsrs": "7.1.0-beta.tsrs9",
     "typescript": "7.0.2"
   },
   "devEngines": {

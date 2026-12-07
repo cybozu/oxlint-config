@@ -24,7 +24,16 @@ export default defineConfig({ extends: [reactTypescript] });
 - `presets/react-typescript`
 - `presets/typescript`
 
-The `*-typescript` presets enable type-aware rules, which require `oxlint-tsgolint` to be installed.
+The `*-typescript` presets enable type-aware rules, which require a type-aware backend to be installed.
+We recommend [`tsrs`](https://github.com/oxc-project/tsrs), the Rust port of TypeScript.
+Oxlint 1.92.0 and later uses it automatically when it is installed:
+
+```bash
+pnpm add -D oxlint tsrs
+```
+
+`oxlint-tsgolint` is still supported as an alternative backend.
+See [Type-Aware Linting](https://oxc.rs/docs/guide/usage/linter/type-aware.html) for details.
 
 ### React Compiler rules (opt-in)
 
