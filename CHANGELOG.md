@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.0](https://github.com/cybozu/oxlint-config/compare/v0.8.0...v0.9.0) (2026-12-15)
+
+
+### Features
+
+* support tsrs as the type-aware linting backend ([#28](https://github.com/cybozu/oxlint-config/issues/28)) ([35d03bf](https://github.com/cybozu/oxlint-config/commit/35d03bf91032631312c638fd006e2febc9f24f57))
+
 ## [0.8.0](https://github.com/cybozu/oxlint-config/compare/v0.7.0...v0.8.0) (2026-11-30)
 
 
