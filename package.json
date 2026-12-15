@@ -71,10 +71,14 @@
   },
   "peerDependencies": {
     "oxlint": ">=1.85.0",
-    "oxlint-tsgolint": ">=7.0.2003"
+    "oxlint-tsgolint": ">=7.0.2003",
+    "tsrs": ">=7.1.0-beta.tsrs9"
   },
   "peerDependenciesMeta": {
     "oxlint-tsgolint": {
+      "optional": true
+    },
+    "tsrs": {
       "optional": true
     }
   },
@@ -84,6 +88,7 @@
     "@types/node": "26.6.11",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
+    "tsrs": "7.1.0-beta.tsrs9",
     "typescript": "7.0.2"
   },
   "devEngines": {
